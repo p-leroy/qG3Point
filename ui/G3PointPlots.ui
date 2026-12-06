@@ -29,7 +29,7 @@
         <string>...</string>
        </property>
        <property name="icon">
-        <iconset resource="../qG3POINT.qrc">
+        <iconset resource="../qG3Point.qrc">
          <normaloff>:/CC/plugin/G3PointPlugin/images/smallCSVFile.png</normaloff>:/CC/plugin/G3PointPlugin/images/smallCSVFile.png</iconset>
        </property>
       </widget>
@@ -40,7 +40,7 @@
         <string>...</string>
        </property>
        <property name="icon">
-        <iconset resource="../qG3POINT.qrc">
+        <iconset resource="../qG3Point.qrc">
          <normaloff>:/CC/plugin/G3PointPlugin/images/dbImageSymbol.png</normaloff>:/CC/plugin/G3PointPlugin/images/dbImageSymbol.png</iconset>
        </property>
       </widget>
@@ -63,7 +63,7 @@
   </layout>
  </widget>
  <resources>
-  <include location="../qG3POINT.qrc"/>
+  <include location="../qG3Point.qrc"/>
  </resources>
  <connections/>
 </ui>
